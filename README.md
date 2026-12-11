@@ -1,2 +1,3 @@
 # python-banking-app
-A beginner python banking application for managing depostis, withdrawals, and account balances.
+AMEER ODEDEPython Banking Application
+This is a beginner-friendly banking application developed using Python that simulates basic financial transactions. It allows users to check their account balance, deposit and withdraw money, check loan and credit card eligibility, and calculate profit or loss. The project demonstrates my understanding of Python functions, conditional statements, user input, and arithmetic operations. I developed this application to improve my programming skills and combine my interests in finance and technology. Future improvements will include multiple transactions, transaction history, user authentication, and database integration.
